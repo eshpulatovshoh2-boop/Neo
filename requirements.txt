@@ -1,0 +1,6 @@
+python-telegram-bot>=21.0
+anthropic
+requests
+pydub
+python-dotenv
+yt-dlp
